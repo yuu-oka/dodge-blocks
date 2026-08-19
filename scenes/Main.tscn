@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://pumb5as573r2"]
+
+[ext_resource type="Script" uid="uid://c4nyqhmoom8s7" path="res://scripts/Main.gd" id="1_elqb8"]
+
+[node name="Main" type="Node2D" unique_id=1034703686]
+script = ExtResource("1_elqb8")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1121762423]
+offset_right = 720.0
+offset_bottom = 1280.0
+mouse_filter = 2
+color = Color(0.08, 0.09, 0.14, 1)
+
+[node name="GameLayer" type="Node2D" parent="." unique_id=210643195]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1393986761]
+
+[node name="ScoreLabel" type="Label" parent="HUD" unique_id=1957238903]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 25.0
+offset_bottom = 47.0
+theme_override_font_sizes/font_size = 32
+text = "SCORE: 0"
+
+[node name="TitleLayer" type="CanvasLayer" parent="." unique_id=860604246]
+
+[node name="CenterContainer" type="CenterContainer" parent="TitleLayer" unique_id=419864891]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TitleLayer/CenterContainer" unique_id=1984092760]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="TitleLabel" type="Label" parent="TitleLayer/CenterContainer/VBoxContainer" unique_id=1075900143]
+layout_mode = 2
+theme_override_font_sizes/font_size = 56
+text = "ブロックよけゲー"
+horizontal_alignment = 1
+
+[node name="InstLabel" type="Label" parent="TitleLayer/CenterContainer/VBoxContainer" unique_id=1452951540]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "← → キー / A・D キーで左右移動"
+horizontal_alignment = 1
+
+[node name="StartLabel" type="Label" parent="TitleLayer/CenterContainer/VBoxContainer" unique_id=921864835]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "スペースキーでスタート"
+horizontal_alignment = 1
+
+[node name="GameOverLayer" type="CanvasLayer" parent="." unique_id=1768897471]
+
+[node name="CenterContainer" type="CenterContainer" parent="GameOverLayer" unique_id=228112072]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GameOverLayer/CenterContainer" unique_id=909814471]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="GameOverLabel" type="Label" parent="GameOverLayer/CenterContainer/VBoxContainer" unique_id=769993582]
+layout_mode = 2
+theme_override_font_sizes/font_size = 56
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="FinalScoreLabel" type="Label" parent="GameOverLayer/CenterContainer/VBoxContainer" unique_id=2023441582]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "SCORE: 0"
+horizontal_alignment = 1
+
+[node name="HighScoreLabel" type="Label" parent="GameOverLayer/CenterContainer/VBoxContainer" unique_id=1843936460]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "HIGH SCORE: 0"
+horizontal_alignment = 1
+
+[node name="RetryLabel" type="Label" parent="GameOverLayer/CenterContainer/VBoxContainer" unique_id=1044396994]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "スペースキーでリトライ"
+horizontal_alignment = 1
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=29370645]
